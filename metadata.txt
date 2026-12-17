@@ -16,3 +16,4 @@ repository=https://github.com/Daniell22-dot/gravmag_hydro_correlator.git
 ; start of optional metadata
 category=Processing
 hasProcessingProvider=True
+tags=gravmag,hydrostructural,potential-field,geophysics,gradient,lineaments,correlation,QGIS,processing
