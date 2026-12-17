@@ -57,7 +57,7 @@ Normalizes horizontal gradients by the vertical derivative to equalize shallow a
 ### 3. Undirected Strike Azimuth Difference (Δθ)
 Evaluates structural parallelism between a geophysical lineament (θ₁) and a drainage or fault segment (θ₂) folded onto \([0^\circ, 180^\circ)\):
 
-\[\Delta\theta = \min\Big(\vert{}\theta_1 - \theta_2\vert{},\; 180^\circ - \vert{}\theta_1 - \theta_2\vert{}\Big) \in [0^\circ, 90^\circ]\]
+\[\Delta\theta = \min\Big(|\theta_1 - \theta_2|,\; 180^\circ - |\theta_1 - \theta_2|\Big) \in [0^\circ, 90^\circ]\]
 
 ---
 

@@ -1,1 +1,4 @@
 DATA/
+
+# Ignore pycache files
+__pycache__/

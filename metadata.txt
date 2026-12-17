@@ -1,0 +1,18 @@
+; GravMag Hydro-Structural Correlator — Plugin Metadata
+; the next section is mandatory
+
+[general]
+name=GravMag Hydro-Structural Correlator
+email=manyasadaniel630@gmail.com
+author=Daniell22
+qgisMinimumVersion=3.28
+description=QGIS Processing plugin for correlating potential-field edge gradients (gravity & magnetic) with surface drainage networks and mapped structural lineaments.
+about=Subsurface geological structures—such as buried faults, basement ridges, intrusive contacts, and fracture corridors—frequently exert structural control over surface watershed evolution, stream deflection, and groundwater flow paths. GravMag Hydro-Structural Correlator bridges potential-field geophysics and surface geomorphology directly inside the QGIS Processing Toolbox.
+version=0.1.0
+tracker=https://github.com/Daniell22-dot/gravmag_hydro_correlator.git
+repository=https://github.com/Daniell22-dot/gravmag_hydro_correlator.git
+; end of mandatory metadata
+
+; start of optional metadata
+category=Processing
+hasProcessingProvider=True
