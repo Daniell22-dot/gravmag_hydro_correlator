@@ -41,23 +41,26 @@ Once enabled, the plugin registers a **GravMag Hydro-Structural** provider in th
 ## Mathematical Formulation
 
 ### 1. Total Horizontal Derivative (THD)
+
 Highlights lateral density or magnetization contrasts (steep gradients over vertical contacts and faults):
 
-\[\text{THD}(x, y) = \sqrt{\left(\frac{\partial f}{\partial x}\right)^2 + \left(\frac{\partial f}{\partial y}\right)^2}\]
+$$\text{THD}(x, y) = \sqrt{\left(\frac{\partial f}{\partial x}\right)^2 + \left(\frac{\partial f}{\partial y}\right)^2}$$
 
-where f(x, y) is the input potential-field grid (mGal or nT) and \(\frac{\partial f}{\partial x}, \frac{\partial f}{\partial y}\) are computed using pixel-scaled Sobel operators.
+where $f(x, y)$ is the input potential-field grid (mGal or nT) and $\left(\frac{\partial f}{\partial x}, \frac{\partial f}{\partial y}\right)$ are computed using pixel-scaled Sobel operators.
 
 ### 2. Tilt Derivative (TDR)
+
 Normalizes horizontal gradients by the vertical derivative to equalize shallow and deep anomaly amplitudes (zero-crossings approximate source edges):
 
-\[\text{TDR}(x, y) = \tan^{-1}\left(\frac{\partial f / \partial z}{\text{THD}(x, y)}\right)\]
+$$\text{TDR}(x, y) = \tan^{-1}\left(\frac{\partial f / \partial z}{\text{THD}(x, y)}\right)$$
 
-*(Note: The initial MVP uses a spatial Laplacian approximation for ∂ f / ∂ z; FFT-based vertical continuation is planned for v0.2).*
+*(Note: The initial MVP uses a spatial Laplacian approximation for $\partial f / \partial z$; FFT-based vertical continuation is planned for v0.2).*
 
-### 3. Undirected Strike Azimuth Difference (Δθ)
-Evaluates structural parallelism between a geophysical lineament (θ₁) and a drainage or fault segment (θ₂) folded onto \([0^\circ, 180^\circ)\):
+### 3. Undirected Strike Azimuth Difference ($\Delta\theta$)
 
-\[\Delta\theta = \min\Big(|\theta_1 - \theta_2|,\; 180^\circ - |\theta_1 - \theta_2|\Big) \in [0^\circ, 90^\circ]\]
+Evaluates structural parallelism between a geophysical lineament ($\theta_1$) and a drainage or fault segment ($\theta_2$) folded onto $[0^\circ, 180^\circ)$:
+
+$$\Delta\theta = \min\Big(|\theta_1 - \theta_2|,\; 180^\circ - |\theta_1 - \theta_2|\Big) \in [0^\circ, 90^\circ]$$
 
 ---
 
