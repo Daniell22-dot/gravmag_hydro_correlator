@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="GravMag Hydro-Structural Correlator Compass Icon">
+  <title>GravMag Hydro-Structural Correlator</title>
+  <desc>Vector icon featuring an azimuthal compass rose, concentric gravity anomaly contours, a diagonal structural fault vector, and an aligned hydrographic drainage stream.</desc>
+
+  <!-- Opaque Rounded Dark Bronze-Charcoal Tile -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#1C1A15"/>
+
+  <!-- Outer Azimuthal Compass Ring & Cardinal Ticks -->
+  <g stroke="#B89352" fill="none" stroke-linecap="round">
+    <circle cx="32" cy="32" r="24.5" stroke-width="1.6"/>
+    <circle cx="32" cy="32" r="20.5" stroke-width="0.9" stroke-opacity="0.75"/>
+    <!-- Cardinal & Intercardinal Ticks -->
+    <line x1="32" y1="5.0" x2="32" y2="11.5" stroke-width="1.6"/>
+    <line x1="32" y1="52.5" x2="32" y2="59.0" stroke-width="1.6"/>
+    <line x1="5.0" y1="32" x2="11.5" y2="32" stroke-width="1.6"/>
+    <line x1="52.5" y1="32" x2="59.0" y2="32" stroke-width="1.6"/>
+    <!-- 45-degree Ticks -->
+    <line x1="13.5" y1="13.5" x2="16.5" y2="16.5" stroke-width="1.2"/>
+    <line x1="50.5" y1="50.5" x2="47.5" y2="47.5" stroke-width="1.2"/>
+    <line x1="50.5" y1="13.5" x2="47.5" y2="16.5" stroke-width="1.2"/>
+    <line x1="13.5" y1="50.5" x2="16.5" y2="47.5" stroke-width="1.2"/>
+  </g>
+
+  <!-- Concentric Gravity Anomaly Contours Inside Compass -->
+  <g fill="none" stroke="#B89352" stroke-linecap="round" stroke-opacity="0.7">
+    <path d="M 14 25 C 19 23, 21 16, 26 14" stroke-width="1.2"/>
+    <path d="M 13 30 C 21 28, 25 19, 31 13" stroke-width="1.2"/>
+    <path d="M 50 39 C 45 41, 43 48, 38 50" stroke-width="1.2"/>
+    <path d="M 51 34 C 43 36, 39 45, 33 51" stroke-width="1.2"/>
+  </g>
+
+  <!-- 4-Point Compass Rose Star -->
+  <g fill="#1C1A15" stroke="#B89352" stroke-width="1.4" stroke-linejoin="round">
+    <polygon points="32,12 35.5,28.5 52,32 35.5,35.5 32,52 28.5,35.5 12,32 28.5,28.5"/>
+    <circle cx="32" cy="32" r="4.2" fill="#1C1A15" stroke="#B89352" stroke-width="1.5"/>
+  </g>
+
+  <!-- Hydrographic Drainage Stream & Tributaries Aligned Along Strike -->
+  <g fill="none" stroke="#4E8A94" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 16 53 C 20 49, 24 47, 26 42 C 28 37, 29 35, 33 31 C 37 27, 38 24, 41 19 C 43 15, 46 13, 49 10" stroke-width="2.4"/>
+    <!-- Left Tributary -->
+    <path d="M 24 46 C 21 44, 18 45, 15 43" stroke-width="1.5"/>
+    <!-- Right Tributary -->
+    <path d="M 39 22 C 43 22, 46 20, 50 21" stroke-width="1.5"/>
+  </g>
+
+  <!-- Crisp Diagonal Structural Fault Strike Vector with Dip Ticks -->
+  <g stroke="#E6D7B9" stroke-linecap="round">
+    <line x1="13" y1="51" x2="51" y2="13" stroke-width="2.4"/>
+    <line x1="21" y1="43" x2="23.8" y2="45.8" stroke-width="1.6"/>
+    <line x1="41" y1="23" x2="43.8" y2="25.8" stroke-width="1.6"/>
+  </g>
+</svg>
