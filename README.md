@@ -24,7 +24,7 @@ Built on pure PyQGIS, `NumPy`, `SciPy`, and `GDAL` (requiring zero external `pip
 * **Potential-Field Edge Enhancement:** Computes Total Horizontal Derivative (THD) and Tilt Derivative (TDR) from Bouguer gravity or Total Magnetic Intensity (TMI) rasters.
 * **CRS & Unit Validation:** Enforces projected coordinate reference systems (meters) prior to spatial differentiation to prevent degree-vs-meter scaling errors.
 * **Geophysical Lineament Extraction:** Vectorizes gradient maxima ridges and zero-tilt contours into strike-attributed lineaments.
-* **Hydro-Structural Correlation:** Evaluates spatial proximity (buffer overlap) and undirected strike-azimuth alignment (\(\Delta\theta \in [0^\circ, 90^\circ]\)) between subsurface gradient lineaments and surface drainage segments or mapped faults.
+* **Hydro-Structural Correlation:** Evaluates spatial proximity (buffer overlap) and undirected strike-azimuth alignment ($\Delta\theta \in [0^\circ, 90^\circ]$) between subsurface gradient lineaments and surface drainage segments or mapped faults.
 * **Zero Extra Dependencies:** Runs natively on the Python environment bundled with standard QGIS 3.28+ installations.
 
 ---
