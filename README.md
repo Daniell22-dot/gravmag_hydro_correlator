@@ -4,9 +4,9 @@
 
 **A QGIS Processing plugin for correlating potential-field edge gradients (gravity & magnetic) with surface drainage networks and mapped structural lineaments.**
 
-![QGIS](https://shields.io)
-![Python](https://shields.io)
-![License](https://shields.io)
+![QGIS](https://img.shields.io/badge/QGIS-3.28%2B-589632?logo=qgis&logoColor=green)
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
+![License](https://img.shields.io/badge/License-GPLv3-blue.svg)
 
 ---
 
