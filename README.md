@@ -1,6 +1,6 @@
 # GravMag Hydro-Structural Correlator
 
-<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/2748a6c7-e8d7-4fc9-978b-dddb43fb50a5" />
+<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/2748a6c7-e8d7-4fc9-978b-dddb43fb50a5" />
 
 
 **A QGIS Processing plugin for correlating potential-field edge gradients (gravity & magnetic) with surface drainage networks and mapped structural lineaments.**
